@@ -28,6 +28,10 @@ Native macOS AI desktop companion · 7 AI endpoints · system telemetry · paral
 
 ---
 
+> [!TIP]
+> **🚀 Next-Gen Product by the Same Creator — Meet [Mosen](https://basion.wang/mosen/)**
+> Looking for a full cross-platform persistent AI companion & workspace across **Web, macOS, Windows, Linux, iOS, and Android**, with zero-markup local CLI bridging (Claude Code, Codex, Gemini CLI, Kimi Code, etc.) and **24/7 isolated cloud computers**? Check out the **[Mosen GitHub Repository](https://github.com/basionwang-bot/mosen)** (open-core frameworks under Apache-2.0) or visit the **[Mosen Official Website](https://basion.wang/mosen/)** · **[Web Workspace](https://app.hermespet.cc)**!
+
 ## AI should not live in only one chat window
 
 HermesPet makes AI part of your macOS desktop: the notch becomes a live task entry point, the screen edge becomes an always-ready console, and the pet changes with your current AI mode, notifies you when work is done, and accepts files and images you drop onto it.
@@ -181,6 +185,7 @@ We want to be plain and precise about where data goes:
 | Channel | Link |
 |---|---|
 | Website | [hermespet.cc](https://hermespet.cc) |
+| Next-gen product (Mosen) | [Mosen Website](https://basion.wang/mosen/) · [GitHub Repository](https://github.com/basionwang-bot/mosen) |
 | Public repository | [github.com/basionwang-bot/HermesPet](https://github.com/basionwang-bot/HermesPet) |
 | Official download | [GitHub Releases](https://github.com/basionwang-bot/HermesPet/releases/latest) |
 | Feedback | [GitHub Issues](https://github.com/basionwang-bot/HermesPet/issues) |
@@ -241,36 +246,17 @@ Desktop AI should feel alive — and remain transparent and controllable.
 
 ---
 
-## 🤝 Project sponsors
+## 🚀 Next-Gen Cross-Platform Product: Mosen
 
-### 🔗 HermesPet × [Infistar.cc 无限星河](https://infistar.cc)
+### ✨ Built by the HermesPet Creator · [Mosen](https://basion.wang/mosen/)
 
-**One API for multiple models · Keep your desktop AI companion active**
+**A persistent cross-platform AI companion & workspace · Full platform coverage + Local CLI Bridge + Cloud Computers**
 
-Thank you to **[Infistar.cc 无限星河](https://infistar.cc)** for sponsoring HermesPet!
+The multi-Agent and cross-device vision behind HermesPet has evolved into our next-generation product, **[Mosen](https://basion.wang/mosen/)** (with open-core frameworks under Apache-2.0):
 
-- 🔥 **Affordable, reliable access**: prices starting at **1% of official provider rates**, with transparent pricing multipliers; redundant nodes help reduce the impact of HTTP 429 rate limits during long conversations.
-- 🌐 **Multiple models, one API key**: access Claude, GPT, Gemini, DeepSeek, and more for roleplay, companionship, and everyday questions.
-- 🐾 **Built for ongoing companionship**: high concurrency and low latency support background listening, autonomous behaviors, and extended interactions.
-- 🎁 **Welcome offers**: the sponsor offers **$5 in trial credits** and an **exclusive first top-up discount**. Visit the website for eligibility and redemption details.
+- 💻 **All major platforms**: **Web, macOS, Windows, Linux, iOS (US App Store), and Android** — start tasks on desktop and follow up or answer native voice calls from your phone.
+- ⚡ **Dual-engine compute · Zero-markup local CLI bridge**: Connect your already-authenticated **Claude Code, OpenAI Codex, Antigravity, Gemini CLI, OpenCode, and Kimi Code** locally at zero markup, or seamlessly hand off long-running tasks to **24/7 isolated cloud computers**.
+- 🧠 **Persistent memory & routines**: Human-editable Markdown memory, scheduled routines, structured Pages & Follow Cards, and explicit `Ask / Auto / Never` approval boundaries.
+- 📦 **Open-Core Frameworks (Apache-2.0)**: Remote voice control kit, rootless Android phone agent, provider-neutral sandbox security guards, 60fps cross-platform expressive avatar engine, edge node SDK, and ESP32 hardware firmware.
 
-**[Visit Infistar.cc →](https://infistar.cc)**
-
-<sub>Service and promotion details above are supplied by the sponsor. Current pricing, model availability, credits, and offer terms are governed by the information on Infistar.cc.</sub>
-
----
-
-### 🔗 HermesPet × [MoreNeed API](https://api.getmoreneed.com/)
-
-**Multi-model API gateway · One key for multiple AI models**
-
-Thank you to **[MoreNeed API](https://api.getmoreneed.com/)** for sponsoring HermesPet!
-
-- 🌐 **Multiple models, one key**: access GPT, Claude, Gemini, DeepSeek, Qwen, Kimi, Grok, and more.
-- 🔌 **OpenAI-compatible API**: connect compatible apps and tools using a custom API endpoint.
-- 💳 **Pay as you go in RMB**: token-based billing with no monthly fee; review models, usage, and costs in the activity log.
-- 🔑 **Per-app API keys**: set spending limits, expiry dates, and allowed models, and disable keys individually.
-
-**[Visit MoreNeed API →](https://api.getmoreneed.com/)**
-
-<sub>Information sourced from the MoreNeed API website. Refer to the website for current models, pricing, and service terms.</sub>
+**[Visit Mosen Website →](https://basion.wang/mosen/)** · **[Explore Mosen on GitHub →](https://github.com/basionwang-bot/mosen)** · **[Launch Web Workspace →](https://app.hermespet.cc)**

@@ -28,6 +28,10 @@
 
 ---
 
+> [!TIP]
+> **🚀 原班团队全新升级 —— 下一代跨端 AI 伙伴工作系统 [Mosen](https://basion.wang/mosen/)**
+> 如果你在寻找覆盖 **Web / macOS / Windows / Linux / iOS / Android** 的全平台持久化 AI 伙伴、免费本机 CLI 零差价直连（Claude Code / Codex / Gemini CLI / Kimi Code 等）与 **24/7 独立云端电脑沙箱**，欢迎前往 **[Mosen GitHub 仓库](https://github.com/basionwang-bot/mosen)**（核心框架 Apache-2.0 开源）或访问 **[Mosen 官网](https://basion.wang/mosen/)** · **[Web 工作台](https://app.hermespet.cc)**！
+
 ## AI 不该只住在一个聊天框
 
 HermesPet 把 AI 变成 macOS 桌面的一部分：刘海下方是实时任务入口，屏幕边缘是随叫随到的操作台，桌宠会跟随当前 AI 模式切换、提醒任务完成，也能接住你拖来的图片和文件。
@@ -181,6 +185,7 @@ Claude Code、Codex、QwenCode、Kimi 与 OpenClaw 都属于可选能力。先�
 | 渠道 | 地址 |
 |---|---|
 | 官网 | [hermespet.cc](https://hermespet.cc) |
+| 下一代产品（Mosen） | [Mosen 官网](https://basion.wang/mosen/) · [GitHub 仓库](https://github.com/basionwang-bot/mosen) |
 | 公共仓库 | [github.com/basionwang-bot/HermesPet](https://github.com/basionwang-bot/HermesPet) |
 | 正式下载 | [GitHub Releases](https://github.com/basionwang-bot/HermesPet/releases/latest) |
 | 问题反馈 | [GitHub Issues](https://github.com/basionwang-bot/HermesPet/issues) |
@@ -241,19 +246,17 @@ HermesPet 由独立开发者长期设计、开发和维护。一个 Star、一�
 
 ---
 
-## 🤝 项目赞助
+## 🚀 下一代跨端产品：Mosen
 
-### 🔗 HermesPet × [MoreNeed API](https://api.getmoreneed.com/)
+### ✨ HermesPet 原班团队打造 · [Mosen](https://basion.wang/mosen/)
 
-**多模型 API 中转 · 一个 Key 连接多种 AI**
+**真正为你干活的跨端 AI 伙伴工作系统 · 全平台覆盖 + 本机 CLI 直连 + 云端电脑沙箱**
 
-感谢 **[MoreNeed API](https://api.getmoreneed.com/)** 赞助本项目！
+HermesPet 的多 Agent 与跨设备协作理念，已全面演进为全新一代产品 **[Mosen](https://basion.wang/mosen/)**（核心框架 Apache-2.0 开源）：
 
-- 🌐 **多模型统一接入**：汇聚 GPT、Claude、Gemini、DeepSeek、通义、Kimi、Grok 等模型，通过一个 API Key 按需切换。
-- 🔌 **OpenAI 兼容接口**：支持自定义 API 地址，方便接入兼容 OpenAI 接口的 AI 应用与工具。
-- 💳 **人民币按量计费**：按实际 Token 用量扣费，无月费；调用模型、用量与费用可在活动记录中核对。
-- 🔑 **独立 Key 管理**：为不同应用分别创建 Key，设置额度上限、到期时间及可用模型，按需停用。
+- 💻 **全平台覆盖**：支持 **Web、macOS、Windows、Linux、iOS（美区 App Store）与 Android**，桌面发起任务、手机随时查看与原生语音接力。
+- ⚡ **双引擎算力 · 本机 CLI 零差价直连**：免费桥接本机已登录的 **Claude Code、OpenAI Codex、Antigravity、Gemini CLI、OpenCode、Kimi Code**；外出合上电脑自动交棒至 **24/7 独立云端电脑沙箱**继续运行。
+- 🧠 **持久化记忆与定时任务**：人类随时可审阅编辑的 Markdown 长期记忆、定时例行任务（Routines）、结构化 Pages / Follow Cards 与 `Ask / Auto / Never` 三级权限审批边界。
+- 📦 **核心框架半开源（Open-Core · Apache-2.0）**：包含远控语音直通套件、安卓免 Root 电话终端、提供商中立沙箱安全守卫、跨端 60fps 灵动表情引擎、端侧节点 SDK 与 ESP32 硬件固件。
 
-**[前往 MoreNeed API →](https://api.getmoreneed.com/)**
-
-<sub>服务信息来自 MoreNeed API 官网；模型清单、价格及服务规则以官网最新说明为准。</sub>
+**[访问 Mosen 官网 →](https://basion.wang/mosen/)** · **[前往 Mosen GitHub 仓库 →](https://github.com/basionwang-bot/mosen)** · **[打开 Web 工作台 →](https://app.hermespet.cc)**
